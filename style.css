@@ -1,0 +1,77 @@
+body {
+  background-color: lightblue;
+  font-family: Arial;
+  font-size: 16px;
+  margin: 20px;
+}
+
+form {
+  background-color: white;
+  width: 650px;
+  padding: 25px;
+  margin: 20px auto;
+  border: 2px solid blue;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+  color: blue;
+  margin: 0px;
+}
+
+p {
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+}
+
+h3 {
+  color: blue;
+  margin: 15px 0px 10px 0px;
+  font-size: 18px;
+}
+
+form div {
+  margin-bottom: 12px;
+}
+
+label {
+  display: inline-block;
+  width: 140px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+  width: 450px;
+  padding: 7px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+textarea {
+  width: 450px;
+  height: 60px;
+  padding: 7px;
+  border: 1px solid gray;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  font-size: 15px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  margin: 10px 5px;
+}
+
+.reset {
+  background-color: gray;
+}
